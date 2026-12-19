@@ -1,0 +1,22 @@
+# Dữ liệu người dùng, tài liệu tải lên, database (không bao giờ commit)
+data/
+
+# Môi trường & phụ thuộc
+.venv/
+venv/
+.env
+node_modules/
+
+# Công cụ phát triển / agent (không cần để chạy ứng dụng)
+.agents/
+skills-lock.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs & tạm
+*.log
+tmp-*
+.DS_Store
+Thumbs.db

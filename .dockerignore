@@ -1,0 +1,13 @@
+data
+.venv
+.agents
+.git
+.gitignore
+*.log
+tmp-*
+.env
+README.md
+DESIGN.md
+DEPLOY.md
+skills-lock.json
+start.bat

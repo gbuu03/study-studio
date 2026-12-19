@@ -1,0 +1,13 @@
+{
+  "name": "study-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Study Studio - workspace học tập cá nhân cho tài liệu lớn (PDF/OCR, DOCX, EPUB, TXT, MD)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
